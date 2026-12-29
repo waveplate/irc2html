@@ -121,21 +121,6 @@ const htmlDoc = toHtmlDocument(rawArt, {
 });
 ```
 
-## Python
-
-Install the package with `python -m pip install .`. It bundles the JavaScript
-renderer and uses Node.js from `PATH`. The Python installation needs no npm
-packages.
-
-```python
-from irc2html import to_html, to_html_document
-
-fragment = to_html("\x02Bold text\x02")
-page = to_html_document("\x0304Red text", title="IRC preview")
-```
-
-Keyword options use the JavaScript option names listed below.
-
 ## Options Reference
 
 | Option | Type | Default | Description |
